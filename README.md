@@ -6,6 +6,11 @@
 source .venv/Scripts/activate
 ```
 
+## Runserver
+
+```bash
+source .venv/Scripts/acti
+```
 ## Git
 
 - Initial project
