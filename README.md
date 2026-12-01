@@ -17,6 +17,6 @@ git init
 - commit changes
 
 ```bash
-git add
+git add .
 git commit -m "Message ..."
 ```
