@@ -9,7 +9,7 @@ source .venv/Scripts/activate
 ## Runserver
 
 ```bash
-source .venv/Scripts/acti
+python manage.py runserver
 ```
 ## Git
 
