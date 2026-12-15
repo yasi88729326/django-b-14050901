@@ -18,6 +18,10 @@ python manage.py runserver
 python manage.py makemigrations
 python manage.py migrate
 ```
+## shell python
+```bash
+python manage.py shell
+```
 
 ## Git
 
